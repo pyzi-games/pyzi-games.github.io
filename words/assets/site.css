@@ -1,0 +1,31 @@
+/* Pyzi Words sayfaları. Renkler oyunun mor düz renginden. */
+*, *::before, *::after { box-sizing: border-box; }
+html { -webkit-text-size-adjust: 100%; }
+body {
+  margin: 0; min-height: 100vh; color: #f1ecfb;
+  background: #160f26 linear-gradient(180deg, #2c1a4f 0, #160f26 700px) no-repeat;
+  font: 400 1.0625rem/1.65 system-ui, -apple-system, "Segoe UI", sans-serif;
+}
+html[data-lang="en"] [lang="tr"], html[data-lang="tr"] [lang="en"] { display: none !important; }
+a { color: #c9a8ff; text-underline-offset: .18em; }
+a:hover { color: #fff; }
+:focus-visible { outline: 3px solid #c9a8ff; outline-offset: 3px; border-radius: 6px; }
+h1, h2, h3 { font-family: ui-rounded, "SF Pro Rounded", system-ui, sans-serif; line-height: 1.2; color: #fff; }
+h1 { font-size: clamp(1.9rem, 6vw, 2.6rem); margin: 24px 0 4px; }
+h2 { font-size: 1.3rem; margin: 36px 0 8px; }
+h3 { font-size: 1.05rem; margin: 22px 0 4px; }
+p, ul { margin: 0 0 12px; }
+ul { padding-left: 1.3em; }
+.wrap { max-width: 720px; margin-inline: auto; padding: 20px clamp(16px, 5vw, 32px) 64px; }
+.top { display: flex; align-items: center; gap: 12px; }
+.brand { display: flex; align-items: center; gap: 10px; margin-right: auto; color: #fff; text-decoration: none; font-weight: 800; }
+.brand img { width: 40px; height: 40px; border-radius: 10px; }
+.langs button {
+  font: 700 .85rem/1 system-ui, sans-serif; color: #bfb2d8; background: none;
+  border: 0; padding: 12px 14px; border-radius: 999px; cursor: pointer;
+}
+html[data-lang="en"] [data-set="en"], html[data-lang="tr"] [data-set="tr"] { background: #5a3d94; color: #fff; }
+.meta { color: #bfb2d8; }
+.short { background: #26183f; border-radius: 16px; padding: 16px 20px; margin: 20px 0; }
+.short p { margin: 0; }
+footer { margin-top: 48px; padding-top: 16px; border-top: 1px solid #3a2a5a; color: #bfb2d8; }
