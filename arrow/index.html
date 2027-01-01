@@ -1,0 +1,171 @@
+<!doctype html>
+<html lang="en" data-lang="en"
+      data-title-en="Pyzi Games, makers of Pyzi Arrows"
+      data-title-tr="Pyzi Games, Pyzi Arrows'un yapımcısı">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Pyzi Games, makers of Pyzi Arrows</title>
+  <meta name="description" content="Pyzi Games makes calm puzzle games. Pyzi Arrows is an arrow puzzle for iPhone and iPad with four modes, from flat grids to a spinning 3D cube.">
+  <meta name="theme-color" content="#4a29a8">
+  <meta property="og:title" content="Pyzi Arrows, an arrow puzzle by Pyzi Games">
+  <meta property="og:description" content="Tap the arrows in the right order and clear the board. Four modes, from flat grids to a spinning 3D cube.">
+  <meta property="og:image" content="https://ogos.dev/pyzi-games/arrow/assets/img/og.jpg">
+  <meta property="og:url" content="https://ogos.dev/pyzi-games/arrow/">
+  <link rel="canonical" href="https://ogos.dev/pyzi-games/arrow/">
+  <meta property="og:type" content="website">
+  <link rel="icon" href="assets/img/icon.png">
+  <link rel="apple-touch-icon" href="assets/img/icon.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Baloo+2:wght@800&family=Figtree:wght@400;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="assets/site.css">
+  <script src="assets/site.js"></script>
+</head>
+<body>
+
+<header class="wrap top">
+  <a class="brand" href="./"><img src="assets/img/icon.png" alt="" width="36" height="36">Pyzi Games</a>
+  <nav aria-label="Site">
+    <a href="#modes"><span lang="en">The game</span><span lang="tr">Oyun</span></a>
+    <a href="#studio"><span lang="en">About</span><span lang="tr">Hakkında</span></a>
+    <a href="privacy/"><span lang="en">Privacy</span><span lang="tr">Gizlilik</span></a>
+  </nav>
+  <div class="langs" role="group" aria-label="Language">
+    <button type="button" data-set="en">EN</button>
+    <button type="button" data-set="tr">TR</button>
+  </div>
+</header>
+
+<main>
+  <section class="wrap hero">
+    <div>
+      <h1><span lang="en">Every arrow wants out.</span><span lang="tr">Her ok gitmek ister.</span></h1>
+      <p class="lede" lang="en">Pyzi Arrows is a calm logic puzzle. Tap an arrow and it flies off the board, as long as nothing is in its way. Find the order that clears them all.</p>
+      <p class="lede" lang="tr">Pyzi Arrows sakin bir mantık bulmacası. Bir oka dokun, önü açıksa tahtadan uçup gitsin. Hepsini temizleyen sırayı bul.</p>
+      <div class="cta">
+        <span class="chunky"><span lang="en">Coming soon to the App Store</span><span lang="tr">Yakında App Store'da</span></span>
+        <small lang="en">Free on iPhone and iPad. No account needed.</small>
+        <small lang="tr">iPhone ve iPad'de ücretsiz. Hesap gerekmez.</small>
+      </div>
+    </div>
+
+    <div class="play" data-board>
+      <div class="play-bar">
+        <p data-status aria-live="polite"></p>
+        <div class="hearts" role="img" aria-label="3 / 3">
+          <svg viewBox="0 0 24 24"><path d="M12 21s-8-5.2-8-11a4.6 4.6 0 0 1 8-3 4.6 4.6 0 0 1 8 3c0 5.800-8 11-8 11z"/></svg>
+          <svg viewBox="0 0 24 24"><path d="M12 21s-8-5.2-8-11a4.6 4.6 0 0 1 8-3 4.6 4.6 0 0 1 8 3c0 5.800-8 11-8 11z"/></svg>
+          <svg viewBox="0 0 24 24"><path d="M12 21s-8-5.2-8-11a4.6 4.6 0 0 1 8-3 4.6 4.6 0 0 1 8 3c0 5.800-8 11-8 11z"/></svg>
+        </div>
+      </div>
+      <div class="board"></div>
+      <div class="play-foot">
+        <p data-count></p>
+        <button type="button" data-new><span lang="en">New board</span><span lang="tr">Yeni tahta</span></button>
+      </div>
+      <noscript><p>This small playable board needs JavaScript.</p></noscript>
+    </div>
+  </section>
+
+  <section class="band" id="modes">
+    <div class="wrap">
+      <h2><span lang="en">One rule, four ways to play it.</span><span lang="tr">Tek kural, dört farklı oyun.</span></h2>
+      <p lang="en">The board above is the simplest one. In the game the same rule stretches into winding lines and wraps around a cube you turn with your finger.</p>
+      <p lang="tr">Yukarıdaki tahta en basit hali. Oyunda aynı kural kıvrımlı çizgilere uzanıyor ve parmağınla döndürdüğün bir küpün etrafını sarıyor.</p>
+
+      <ul class="modes">
+        <li style="--tone: var(--coral)">
+          <img class="phone" src="assets/img/blocks.jpg" width="520" height="1130" loading="lazy" alt="Pyzi Arrows 2D Blocks level: a flat grid of coloured arrow tiles">
+          <h3><span lang="en">2D Blocks</span><span lang="tr">2D Blok</span></h3>
+          <p lang="en">Single-cell arrows on a flat grid. The classic.</p>
+          <p lang="tr">Düz ızgarada tek hücrelik oklar. Klasik olan.</p>
+        </li>
+        <li style="--tone: var(--teal)">
+          <img class="phone" src="assets/img/lines.jpg" width="520" height="1130" loading="lazy" alt="Pyzi Arrows 2D Lines level: long winding arrows woven around each other">
+          <h3><span lang="en">2D Lines</span><span lang="tr">2D Çizgi</span></h3>
+          <p lang="en">Long, winding arrows woven around each other.</p>
+          <p lang="tr">Birbirine dolanan uzun, kıvrımlı oklar.</p>
+        </li>
+        <li style="--tone: var(--gold)">
+          <img class="phone" src="assets/img/cube.jpg" width="520" height="1130" loading="lazy" alt="Pyzi Arrows 3D Cube level: a cube with arrows on every face">
+          <h3><span lang="en">3D Cube</span><span lang="tr">3D Küp</span></h3>
+          <p lang="en">Arrows on every face. Turn the cube to find the free ones.</p>
+          <p lang="tr">Her yüzde oklar. Küpü çevir, önü açık olanı bul.</p>
+        </li>
+        <li style="--tone: var(--lilac)">
+          <img class="phone" src="assets/img/cubelines.jpg" width="520" height="1130" loading="lazy" alt="Pyzi Arrows 3D Lines level: winding arrows wrapped around a cube">
+          <h3><span lang="en">3D Lines</span><span lang="tr">3D Çizgi</span></h3>
+          <p lang="en">Winding arrows that wrap around the corners of the cube.</p>
+          <p lang="tr">Küpün köşelerinden dolanan kıvrımlı oklar.</p>
+        </li>
+      </ul>
+    </div>
+  </section>
+
+  <section class="band">
+    <div class="wrap journey">
+      <img class="phone" src="assets/img/map.jpg" width="520" height="1130" loading="lazy" alt="Pyzi Arrows journey map with numbered levels and stars">
+      <div>
+        <h2><span lang="en">Levels that never run out.</span><span lang="tr">Bitmeyen seviyeler.</span></h2>
+        <ul class="facts">
+          <li>
+            <strong><span lang="en">Always solvable</span><span lang="tr">Çözümü garantili</span></strong>
+            <span lang="en">Every level is checked before you see it. If you are stuck, there is still a way.</span>
+            <span lang="tr">Her seviye önüne gelmeden denetlenir. Takıldıysan bile bir yol vardır.</span>
+          </li>
+          <li>
+            <strong><span lang="en">Harder, one step at a time</span><span lang="tr">Adım adım zorlaşır</span></strong>
+            <span lang="en">A journey map with up to three stars on each level.</span>
+            <span lang="tr">Yolculuk haritası ve seviye başına üç yıldız.</span>
+          </li>
+          <li>
+            <strong><span lang="en">Hint, Remove, Magnet</span><span lang="tr">İpucu, Sil, Mıknatıs</span></strong>
+            <span lang="en">Earn coins as you play and spend them when a board fights back.</span>
+            <span lang="tr">Oynadıkça altın kazan, tahta direndiğinde harca.</span>
+          </li>
+          <li>
+            <strong><span lang="en">Quiet when you want it</span><span lang="tr">İstediğinde sessiz</span></strong>
+            <span lang="en">Music, sound effects and haptics each have their own switch.</span>
+            <span lang="tr">Müzik, ses ve titreşim ayrı ayrı kapatılabilir.</span>
+          </li>
+          <li>
+            <strong><span lang="en">15 languages</span><span lang="tr">15 dil</span></strong>
+            <span lang="en">Pick one inside the game, whatever your phone is set to.</span>
+            <span lang="tr">Telefonun hangi dilde olursa olsun, oyunun içinden seç.</span>
+          </li>
+          <li>
+            <strong><span lang="en">Free, with ads</span><span lang="tr">Ücretsiz, reklamlı</span></strong>
+            <span lang="en">One purchase removes the banner and the ads between levels.</span>
+            <span lang="tr">Tek bir satın alma, banner'ı ve seviye arası reklamları kaldırır.</span>
+          </li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <section class="band" id="studio">
+    <div class="wrap">
+      <div class="studio">
+        <h2><span lang="en">Pyzi Games makes calm puzzles.</span><span lang="tr">Pyzi Games sakin bulmacalar yapar.</span></h2>
+        <div>
+          <p lang="en">Pyzi Games is where Oğulcan Özcan, an independent developer, publishes his games. The kind worth making have one clear rule, no timers shouting at you, and levels you can finish on a bus ride. Pyzi Arrows is the first one out.</p>
+          <p lang="tr">Pyzi Games, bağımsız geliştirici Oğulcan Özcan'ın oyunlarını yayımladığı isim. Yapmaya değer oyunların tek ve net bir kuralı olur, seni süreyle sıkıştırmaz ve bir otobüs yolculuğunda biter. Pyzi Arrows bunların ilki.</p>
+          <p lang="en">Questions, bugs or ideas: <a href="mailto:bsogulcan@gmail.com">bsogulcan@gmail.com</a></p>
+          <p lang="tr">Soru, hata ya da fikir için: <a href="mailto:bsogulcan@gmail.com">bsogulcan@gmail.com</a></p>
+        </div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="wrap foot">
+  <p>© 2026 Pyzi Games</p>
+  <a href="privacy/"><span lang="en">Privacy Policy</span><span lang="tr">Gizlilik Politikası</span></a>
+  <a href="privacy-choices/"><span lang="en">Your Privacy Choices</span><span lang="tr">Gizlilik Tercihlerin</span></a>
+  <a href="mailto:bsogulcan@gmail.com"><span lang="en">Contact</span><span lang="tr">İletişim</span></a>
+</footer>
+
+<script src="assets/board.js"></script>
+</body>
+</html>
